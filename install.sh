@@ -6,3 +6,4 @@ if [[ $EUID -eq 0 ]]; then
 fi
 
 cp agents.sh $HOME/.local/bin/agents
+cp agents-rocm.sh $HOME/.local/bin/agents-rocm
