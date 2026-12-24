@@ -1,8 +1,7 @@
 
 FROM ubuntu:latest
 
-RUN apt-get update -y
-RUN apt-get install -y --no-install-recommends bash ca-certificates git ripgrep nodejs npm sudo
+RUN apt-get update -y && apt-get install -y --no-install-recommends bash ca-certificates git ripgrep nodejs npm sudo
 RUN rm -rf /var/lib/apt/lists/*
 RUN npm install -g --ignore-scripts @earendil-works/pi-coding-agent
 
